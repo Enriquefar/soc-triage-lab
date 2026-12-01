@@ -30,6 +30,8 @@ True Positive – confirmed brute-force activity against SSH service.
 
 ## Evidence
 SPL query used: index=linux_lab sourcetype=linux_secure "Failed password" | stats count by src_ip, user, action
+![SSH brute force detection in Splunk](../screenshots/ssh-bruteforce-events-splunk.png)
+![SSH brute force detection in Splunk](../screenshots/ssh-bruteforce-statistics-splunk.png)
 
 ## Notes
 The attack rate was slow (~1.6 attempts/minute), consistent with SSH connection
