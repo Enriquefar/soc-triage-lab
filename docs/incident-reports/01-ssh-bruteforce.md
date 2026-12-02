@@ -29,9 +29,11 @@ True Positive – confirmed brute-force activity against SSH service.
 - Restrict SSH access by source IP via firewall rule
 
 ## Evidence
-SPL query used: index=linux_lab sourcetype=linux_secure "Failed password" | stats count by src_ip, user, action
-![SSH brute force detection in Splunk](../screenshots/ssh-bruteforce-events-splunk.png)
-![SSH brute force detection in Splunk](../screenshots/ssh-bruteforce-statistics-splunk.png)
+SPL query used: 
+`dex=linux_lab sourcetype=linux_secure "Failed password" | stats count by src_ip, user, action`
+
+![SSH brute force detection in Splunk](../screenshots/01-ssh-bruteforce/ssh-bruteforce-events-splunk.png)
+![SSH brute force detection in Splunk](../screenshots/01-ssh-bruteforce/ssh-bruteforce-statistics-splunk.png)
 
 ## Notes
 The attack rate was slow (~1.6 attempts/minute), consistent with SSH connection
