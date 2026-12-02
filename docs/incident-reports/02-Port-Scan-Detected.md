@@ -16,8 +16,8 @@ were detected, originating from 192.168.56.102, consistent with a network port s
 SPL query used:
 `index=linux_lab sourcetype=ufw "BLOCK" | stats count by DPT `
 
-![Port scan detection in Splunk](../screenshots/01-Port-Scan/Port-Scan-events-splunk.png)
-![Port scan detection in Splunk](../screenshots/01-Port-Scan/Port-Scan-statistics-splunk.png)
+![Port scan detection in Splunk](../screenshots/02-Port-Scan/Port-Scan-events-splunk.png)
+![Port scan detection in Splunk](../screenshots/02-Port-Scan/Port-Scan-statistics-splunk.png)
 
 ## MITRE ATT&CK Mapping
 - Technique: T1046 – Network Service Scanning
